@@ -1,0 +1,28 @@
+# 编译生成的目标文件
+*.o
+*.a
+*.so
+
+# 可执行文件
+test_static
+test_static_lto
+test_no_export
+
+# 编译器生成的临时文件
+*.d
+*.dSYM/
+
+# 调试信息
+*.dwarf
+
+# 编辑器和IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 其他临时文件
+*.log
+core
